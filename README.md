@@ -30,6 +30,25 @@ Live site: **[https://sellergauge.com](https://sellergauge.com)**
 
 ---
 
+## 2026 UK, Australia & Canada Tax & Seller Fee Reference
+
+| Region / Platform | 2026 Standard Rate | Worked Example | Free Calculator |
+| --- | --- | --- | --- |
+| UK VAT (HMRC) | 20% standard, 5% reduced | £100 net = £120 gross (£20 VAT) | [UK VAT Calculator](https://sellergauge.com/calculators/uk-vat-calculator) |
+| Australia GST (ATO) | 10% (1/11th of gross) | A$100 excl. = A$110 incl. | [Australia GST Calculator](https://sellergauge.com/calculators/au-gst-calculator) |
+| Canada GST/HST (CRA) | 5% GST to 15% HST by province | CA$100 in ON = CA$113.00 | [Canada GST/HST Calculator](https://sellergauge.com/calculators/canada-gst-hst-calculator) |
+| PayPal UK | 2.9% + £0.30 Checkout; 1.2% + £0.30 card | £3.20 fee on £100 (£96.80 net) | [PayPal UK Fee Calculator](https://sellergauge.com/calculators/paypal-uk-fee-calculator) |
+| eBay UK | 0% FVF private; ~12.9% + £0.30 + 0.42% reg biz | £8.89 biz fee on £64.50 | [eBay UK Fee Calculator](https://sellergauge.com/calculators/ebay-uk-fee-calculator) |
+| Etsy UK | ~£0.16 + 6.5% + 4.0% + £0.20 (+20% VAT) | £4.98 base / £5.98 w/ VAT on £44 | [Etsy UK Fee Calculator](https://sellergauge.com/calculators/etsy-uk-fee-calculator) |
+
+---
+
+## Embeddable Calculators
+
+All **41 calculators** on SellerGauge can be embedded for free in any blog, guide, or website via `/embed/<slug>` (for example, [`https://sellergauge.com/embed/uk-vat-calculator`](https://sellergauge.com/embed/uk-vat-calculator)). Every tool page includes a ready-to-copy **"Embed this calculator"** snippet.
+
+---
+
 ## Flagship 2026 Comparison Guides
 
 - [2026 Seller Fee Benchmark: PayPal vs Stripe vs Payoneer vs Amazon vs eBay vs Etsy](https://sellergauge.com/guides/2026-seller-fee-benchmark)
