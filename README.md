@@ -1,2 +1,46 @@
-# 2026-seller-fee-reference
-2026 verified marketplace &amp; payment processor fee reference (PayPal, Stripe, Payoneer, Wise, Amazon FBA, eBay, Etsy, Poshmark, Mercari, Depop, Shopify, StockX, Whatnot, Upwork, Fiverr) — powered by SellerGauge.
+# SellerGauge — Free Seller Fee, Margin, VAT & Payout Calculators
+
+Live site: **[https://sellergauge.com](https://sellergauge.com)**
+
+**SellerGauge** provides **35 free, no-sign-up calculators** and **43 source-backed guides** for online sellers, resellers, and freelancers. Every platform fee rate is checked against official 2026 provider pricing pages, with the formula, worked examples, and source links shown on every page.
+
+---
+
+## 2026 Verified Fee Quick Reference (US Standard Rates)
+
+| Platform | Standard 2026 Rate | Fee on $100 | Calculator |
+| --- | --- | --- | --- |
+| **Stripe** (online card) | 2.9% + $0.30 | $3.20 ($96.80 net) | [Stripe Fee Calculator](https://sellergauge.com/calculators/stripe-fee-calculator) |
+| **PayPal Checkout** | 3.49% + $0.49 (+1.50% intl) | $3.98 ($96.02 net) | [PayPal Fee Calculator](https://sellergauge.com/calculators/paypal-fee-calculator) |
+| **Wise** (cross-border FX) | ~0.55% + $1.20 (mid-market FX) | ~$1.75 | [Wise vs Payoneer Calculator](https://sellergauge.com/calculators/wise-vs-payoneer-calculator) |
+| **Payoneer** | 0–1% receive; $1.50 same-currency or up to 2% FX withdrawal | ~$2.00–$3.00 | [Payoneer Fee Calculator](https://sellergauge.com/calculators/payoneer-fee-calculator) |
+| **Shopify** (Basic, Shopify Payments) | 2.9% + $0.30 (0% gateway fee) | $3.20 ($96.80 net) | [Shopify Fee Calculator](https://sellergauge.com/calculators/shopify-fee-calculator) |
+| **Depop** (US/UK, not Boosted) | 0% selling fee + 3.3% + $0.45 processing | $3.75 ($96.25 net) | [Depop Fee Calculator](https://sellergauge.com/calculators/depop-fee-calculator) |
+| **Etsy** (no Offsite Ads) | $0.20 listing + 6.5% transaction + 3% + $0.25 | $9.95 ($90.05 net) | [Etsy Fee Calculator](https://sellergauge.com/calculators/etsy-fee-calculator) |
+| **Mercari** (US) | 10% selling fee | $10.00 ($90.00 net) | [Mercari Fee Calculator](https://sellergauge.com/calculators/mercari-fee-calculator) |
+| **Whatnot** (US standard) | 8% item commission + 2.9% + $0.30 processing | $11.20 ($88.80 net) | [Whatnot Fee Calculator](https://sellergauge.com/calculators/whatnot-fee-calculator) |
+| **StockX** (Level 1) | 9% seller fee + 3% processing + $4 shipping | $16.00 ($84.00 net) | [StockX Fee Calculator](https://sellergauge.com/calculators/stockx-fee-calculator) |
+| **Grailed** (US) | 9% commission + 3.49% + $0.49 processing | $12.98 ($87.02 net) | [Grailed Fee Calculator](https://sellergauge.com/calculators/grailed-fee-calculator) |
+| **TikTok Shop** (US) | 6% standard referral fee + optional affiliate % | $6.00 (before affiliate) | [TikTok Shop Fee Calculator](https://sellergauge.com/calculators/tiktok-shop-fee-calculator) |
+| **eBay** (most categories) | 13.6% final value + $0.40 per order (+1.65% intl) | $14.00 ($86.00 net) | [eBay Fee Calculator](https://sellergauge.com/calculators/ebay-fee-calculator) |
+| **Amazon** (US) | 15% referral (min $0.30) + FBA fulfillment (+3.5% fuel surcharge) | $15.00 + FBA | [Amazon FBA Revenue Calculator](https://sellergauge.com/calculators/amazon-fba-revenue-calculator) |
+| **Poshmark** (US) | $2.95 under $15; 20% at $15+ | $20.00 ($80.00 net) | [Poshmark Fee Calculator](https://sellergauge.com/calculators/poshmark-fee-calculator) |
+| **Upwork** | 10% standard freelancer service fee | $10.00 ($90.00 net) | [Upwork Fee Calculator](https://sellergauge.com/calculators/upwork-fee-calculator) |
+| **Fiverr** | 20% flat seller commission | $20.00 ($80.00 net) | [Fiverr Fee Calculator](https://sellergauge.com/calculators/fiverr-fee-calculator) |
+
+---
+
+## Flagship 2026 Comparison Guides
+
+- [2026 Seller Fee Benchmark: PayPal vs Stripe vs Payoneer vs Amazon vs eBay vs Etsy](https://sellergauge.com/guides/2026-seller-fee-benchmark)
+- [Poshmark vs Mercari vs Depop vs eBay vs Grailed Fees (2026)](https://sellergauge.com/guides/reseller-marketplace-fees-compared)
+- [Upwork vs Fiverr Fees (2026): How Much Do You Keep From $100 and $1,000?](https://sellergauge.com/guides/upwork-vs-fiverr-fees-2026)
+- [Wise vs Payoneer Fees (2026): Which Pays More on $1,000?](https://sellergauge.com/guides/wise-vs-payoneer-fees-2026)
+
+---
+
+## Machine-Readable AI Reference
+
+- [`/llms.txt`](https://sellergauge.com/llms.txt) — Concise directory + 2026 fee reference table
+- [`/llms-full.txt`](https://sellergauge.com/llms-full.txt) — Complete fee tables, FAQs, and official sources
+- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (90 URLs)
