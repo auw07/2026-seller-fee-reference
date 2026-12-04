@@ -1,65 +1,70 @@
 # SellerGauge — Free Seller Fee, Margin, VAT & Payout Calculators
 
-Live site: **[https://sellergauge.com](https://sellergauge.com)**
+Live site: **[https://sellergauge.com](https://sellergauge.com)** · Printable Cheat Sheets: **[sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)** · Deutsch (DACH): **[sellergauge.com/de](https://sellergauge.com/de)**
 
-**SellerGauge** provides **35 free, no-sign-up calculators** and **43 source-backed guides** for online sellers, resellers, and freelancers. Every platform fee rate is checked against official 2026 provider pricing pages, with the formula, worked examples, and source links shown on every page.
+**SellerGauge** provides **60 free, no-sign-up calculators** (**54 English** + **6 German `/de`**), **26 vertical `1000×1500` PNG cheat sheets**, and source-backed guides for online sellers, resellers, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
+
+Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`](./data/2026-seller-fees.json)
 
 ---
 
 ## 2026 Verified Fee Quick Reference (US Standard Rates)
 
-| Platform | Standard 2026 Rate | Fee on $100 | Calculator |
+| Platform | Verified 2026 Rate | Net / Fee Example | Live Calculator |
 | --- | --- | --- | --- |
-| **Stripe** (online card) | 2.9% + $0.30 | $3.20 ($96.80 net) | [Stripe Fee Calculator](https://sellergauge.com/calculators/stripe-fee-calculator) |
-| **PayPal Checkout** | 3.49% + $0.49 (+1.50% intl) | $3.98 ($96.02 net) | [PayPal Fee Calculator](https://sellergauge.com/calculators/paypal-fee-calculator) |
-| **Wise** (cross-border FX) | ~0.55% + $1.20 (mid-market FX) | ~$1.75 | [Wise vs Payoneer Calculator](https://sellergauge.com/calculators/wise-vs-payoneer-calculator) |
-| **Payoneer** | 0–1% receive; $1.50 same-currency or up to 2% FX withdrawal | ~$2.00–$3.00 | [Payoneer Fee Calculator](https://sellergauge.com/calculators/payoneer-fee-calculator) |
-| **Shopify** (Basic, Shopify Payments) | 2.9% + $0.30 (0% gateway fee) | $3.20 ($96.80 net) | [Shopify Fee Calculator](https://sellergauge.com/calculators/shopify-fee-calculator) |
-| **Depop** (US/UK, not Boosted) | 0% selling fee + 3.3% + $0.45 processing | $3.75 ($96.25 net) | [Depop Fee Calculator](https://sellergauge.com/calculators/depop-fee-calculator) |
-| **Etsy** (no Offsite Ads) | $0.20 listing + 6.5% transaction + 3% + $0.25 | $9.95 ($90.05 net) | [Etsy Fee Calculator](https://sellergauge.com/calculators/etsy-fee-calculator) |
-| **Mercari** (US) | 10% selling fee | $10.00 ($90.00 net) | [Mercari Fee Calculator](https://sellergauge.com/calculators/mercari-fee-calculator) |
-| **Whatnot** (US standard) | 8% item commission + 2.9% + $0.30 processing | $11.20 ($88.80 net) | [Whatnot Fee Calculator](https://sellergauge.com/calculators/whatnot-fee-calculator) |
-| **StockX** (Level 1) | 9% seller fee + 3% processing + $4 shipping | $16.00 ($84.00 net) | [StockX Fee Calculator](https://sellergauge.com/calculators/stockx-fee-calculator) |
-| **Grailed** (US) | 9% commission + 3.49% + $0.49 processing | $12.98 ($87.02 net) | [Grailed Fee Calculator](https://sellergauge.com/calculators/grailed-fee-calculator) |
-| **TikTok Shop** (US) | 6% standard referral fee + optional affiliate % | $6.00 (before affiliate) | [TikTok Shop Fee Calculator](https://sellergauge.com/calculators/tiktok-shop-fee-calculator) |
-| **eBay** (most categories) | 13.6% final value + $0.40 per order (+1.65% intl) | $14.00 ($86.00 net) | [eBay Fee Calculator](https://sellergauge.com/calculators/ebay-fee-calculator) |
-| **Amazon** (US) | 15% referral (min $0.30) + FBA fulfillment (+3.5% fuel surcharge) | $15.00 + FBA | [Amazon FBA Revenue Calculator](https://sellergauge.com/calculators/amazon-fba-revenue-calculator) |
-| **Poshmark** (US) | $2.95 under $15; 20% at $15+ | $20.00 ($80.00 net) | [Poshmark Fee Calculator](https://sellergauge.com/calculators/poshmark-fee-calculator) |
-| **Upwork** | 10% standard freelancer service fee | $10.00 ($90.00 net) | [Upwork Fee Calculator](https://sellergauge.com/calculators/upwork-fee-calculator) |
-| **Fiverr** | 20% flat seller commission | $20.00 ($80.00 net) | [Fiverr Fee Calculator](https://sellergauge.com/calculators/fiverr-fee-calculator) |
+| **Square** (In-Person / Online) | 2.6% + $0.15 in-person; 3.3% + $0.30 online | $97.25 / $96.40 net on $100 | [Square Fee Calculator](https://sellergauge.com/calculators/square-fee-calculator) |
+| **Stripe** (Online Card) | 2.9% + $0.30 | $3.20 fee ($96.80 net on $100) | [Stripe Fee Calculator](https://sellergauge.com/calculators/stripe-fee-calculator) |
+| **PayPal Checkout** (US) | 3.49% + $0.49 (+1.50% intl) | $3.98 fee ($96.02 net on $100) | [PayPal Fee Calculator](https://sellergauge.com/calculators/paypal-fee-calculator) |
+| **Wise vs Payoneer** ($1,000 FX) | Wise ~0.55% + $1.20 vs Payoneer up to 2% FX | $993.30 vs $980.00 ($970 w/ 1% rec) | [Wise vs Payoneer Calculator](https://sellergauge.com/calculators/wise-vs-payoneer-calculator) |
+| **Payoneer** | 0% local rec / 1% ACH; $1.50 or <=2% FX out; $29.95/yr (<$2k/12mo) | $0–$20 FX + annual rule | [Payoneer Fee Calculator](https://sellergauge.com/calculators/payoneer-fee-calculator) |
+| **Shopify** (Shopify Payments US) | 2.9%+$0.30 Basic; 2.7% Grow; 2.5% Adv. (+2%–0.6% 3rd-party) | $2.77 on $85 (Basic) | [Shopify Fee Calculator](https://sellergauge.com/calculators/shopify-fee-calculator) |
+| **Vinted** (US / UK / EU) | 0% seller fee (buyer pays $0.70 + 5%) | $100.00 net on $100 | [Vinted Fee Calculator](https://sellergauge.com/calculators/vinted-fee-calculator) |
+| **Depop** (US / UK, non-Boosted) | 0% selling fee + 3.3% + $0.45 US (+8% optional Boost) | $96.25 net on $100 | [Depop Fee Calculator](https://sellergauge.com/calculators/depop-fee-calculator) |
+| **Etsy** (no Offsite Ads) | $0.20 listing + 6.5% transaction + 3% + $0.25 (+12%–15% ads) | $9.95 base ($90.05 net on $100) | [Etsy Fee Calculator](https://sellergauge.com/calculators/etsy-fee-calculator) |
+| **Printify + Etsy POD** | Etsy fees + Printify base/ship ($29/mo Premium -20%) | Breaks even @ 14 tees/mo | [Printify Etsy Profit Calculator](https://sellergauge.com/calculators/printify-etsy-profit-calculator) |
+| **Mercari** (US) | 10% flat selling fee (processing included) | $10.00 ($90.00 net on $100) | [Mercari Fee Calculator](https://sellergauge.com/calculators/mercari-fee-calculator) |
+| **Grailed** (May 2026 Tiered) | 6% (<$120, $1.99 min) / 9% ($120+) + 3.49%+$0.49 US Stripe | $90.02 on $100; $143.90 on $165 | [Grailed Fee Calculator](https://sellergauge.com/calculators/grailed-fee-calculator) |
+| **Whatnot** (US Live) | 8% item (4% coins) + 2.9% + $0.30 on buyer total | $44.02 net on $50+$8 ship/tax | [Whatnot Fee Calculator](https://sellergauge.com/calculators/whatnot-fee-calculator) |
+| **TCGplayer** (US Cards) | 10.75% ($75 cap) + 2.5% + $0.30 (Pro / Direct tiers avail.) | $22.43 net on $25 card + $3.05 S/T | [TCGplayer Fee Calculator](https://sellergauge.com/calculators/tcgplayer-fee-calculator) |
+| **StockX** (Level 1 US) | 9% seller + 3% processing + $5.00 flat US ship | $83.00 net on $100 | [StockX Fee Calculator](https://sellergauge.com/calculators/stockx-fee-calculator) |
+| **GOAT** (US 90+) | 9.5% + $5 + 2.9% ACH cash-out (0% GOAT credit) | $83.02 ACH / $85.50 credit on $100 | [GOAT Fee Calculator](https://sellergauge.com/calculators/goat-fee-calculator) |
+| **TikTok Shop** (US) | 6% referral + optional creator affiliate (5%–20%) | $14.90 net on $35 SKU (10% aff.) | [TikTok Shop Fee Calculator](https://sellergauge.com/calculators/tiktok-shop-fee-calculator) |
+| **Break-Even ROAS** | Formula comparing Shopify Ads vs Marketplace affiliates | 4.50x ROAS vs 20% TT affiliate | [Break-Even ROAS Calculator](https://sellergauge.com/calculators/break-even-roas-calculator) |
+| **Temu** (Local-to-Local US) | ~5% category referral + promos + returns allowance | $9.70 est. net on $28 ($8 COGS) | [Temu Profit Calculator](https://sellergauge.com/calculators/temu-profit-calculator) |
+| **eBay** (US most cats.) | 13.6% on item + ship + tax + $0.40 (>$10) | $10.60 fee on $65 + $10 ship | [eBay Fee Calculator](https://sellergauge.com/calculators/ebay-fee-calculator) |
+| **Amazon FBA** (US) | 15% referral + FBA + 3.5% fuel (Apr 2026) + Oct 15–Jan 14 peak | $39.99/mo Pro breaks even @ 41/mo | [Amazon FBA Revenue Calculator](https://sellergauge.com/calculators/amazon-fba-revenue-calculator) |
+| **Walmart Marketplace** (US) | $0/mo plan + 6%–15% tiered referral (5% apparel <=$15) | Zero monthly subscription | [Walmart Marketplace Calculator](https://sellergauge.com/calculators/walmart-marketplace-fee-calculator) |
+| **Landed Cost** | (Factory + Freight + Customs Duty + Brokerage + Prep) ÷ Units | $6.50 FOB -> $9.88/unit landed | [Landed Cost Calculator](https://sellergauge.com/calculators/landed-cost-calculator) |
+| **Poshmark** (US) | $2.95 flat under $15; 20% at $15+ | $80.00 net on $100 | [Poshmark Fee Calculator](https://sellergauge.com/calculators/poshmark-fee-calculator) |
+| **Upwork vs Fiverr** | Upwork 0%–15% (+$0.99 local bank) vs Fiverr 20% flat | $899.01 vs $800.00 on $1,000 | [Upwork Fee Calculator](https://sellergauge.com/calculators/upwork-fee-calculator) |
+| **Gumroad vs Paddle MoR** | Paddle 5% + $0.50 all-in vs Gumroad 10% + $0.50 + 2.9% + $0.30 | $94.50 vs $86.30 on $100 | [Gumroad vs Paddle Calculator](https://sellergauge.com/calculators/gumroad-vs-paddle-fee-calculator) |
+| **App Store & Google Play** | 15% Small Business (<=$1M/yr, enroll) vs 30% standard | $16.99 vs $13.99 on $19.99 | [App Store Fee Calculator](https://sellergauge.com/calculators/app-store-fee-calculator) |
 
 ---
 
-## 2026 UK, Australia & Canada Tax & Seller Fee Reference
+## 2026 UK, Australia, Canada & Germany (DACH) Calculators
 
-| Region / Platform | 2026 Standard Rate | Worked Example | Free Calculator |
-| --- | --- | --- | --- |
-| UK VAT (HMRC) | 20% standard, 5% reduced | £100 net = £120 gross (£20 VAT) | [UK VAT Calculator](https://sellergauge.com/calculators/uk-vat-calculator) |
-| Australia GST (ATO) | 10% (1/11th of gross) | A$100 excl. = A$110 incl. | [Australia GST Calculator](https://sellergauge.com/calculators/au-gst-calculator) |
-| Canada GST/HST (CRA) | 5% GST to 15% HST by province | CA$100 in ON = CA$113.00 | [Canada GST/HST Calculator](https://sellergauge.com/calculators/canada-gst-hst-calculator) |
-| PayPal UK | 2.9% + £0.30 Checkout; 1.2% + £0.30 card | £3.20 fee on £100 (£96.80 net) | [PayPal UK Fee Calculator](https://sellergauge.com/calculators/paypal-uk-fee-calculator) |
-| eBay UK | 0% FVF private; ~12.9% + £0.30 + 0.42% reg biz | £8.89 biz fee on £64.50 | [eBay UK Fee Calculator](https://sellergauge.com/calculators/ebay-uk-fee-calculator) |
-| Etsy UK | ~£0.16 + 6.5% + 4.0% + £0.20 (+20% VAT) | £4.98 base / £5.98 w/ VAT on £44 | [Etsy UK Fee Calculator](https://sellergauge.com/calculators/etsy-uk-fee-calculator) |
-
----
-
-## Embeddable Calculators
-
-All **41 calculators** on SellerGauge can be embedded for free in any blog, guide, or website via `/embed/<slug>` (for example, [`https://sellergauge.com/embed/uk-vat-calculator`](https://sellergauge.com/embed/uk-vat-calculator)). Every tool page includes a ready-to-copy **"Embed this calculator"** snippet.
+| Region / Platform | 2026 Standard Rate | Live Calculator |
+| --- | --- | --- |
+| UK VAT / PayPal UK / eBay UK / Etsy UK | 20% VAT · PayPal 2.9%+£0.30 · eBay 0% private | [UK VAT Calculator](https://sellergauge.com/calculators/uk-vat-calculator) |
+| Australia GST | 10% GST (1/11th of gross) | [Australia GST Calculator](https://sellergauge.com/calculators/au-gst-calculator) |
+| Canada GST / HST | 5% GST to 15% HST by province | [Canada GST/HST Calculator](https://sellergauge.com/calculators/canada-gst-hst-calculator) |
+| **PayPal Gebührenrechner (DE)** | 2,49% + 0,35 € DE Inlandszahlung | [PayPal Gebührenrechner](https://sellergauge.com/de/paypal-gebuehrenrechner) |
+| **eBay Gebührenrechner (DE)** | 0 € privat DE · gewerblich nach Kategorie | [eBay Gebührenrechner](https://sellergauge.com/de/ebay-gebuehrenrechner) |
+| **Etsy Gebührenrechner (DE)** | 0,20 $ + 6,5% Transaktion + 4% + 0,30 € (+19% USt) | [Etsy Gebührenrechner](https://sellergauge.com/de/etsy-gebuehrenrechner) |
+| **Stripe / Vinted / MwSt (DE)** | Stripe DE · Vinted 0% Verkäufer · 19% / 7% MwSt | [Alle DE Rechner](https://sellergauge.com/de) |
 
 ---
 
-## Flagship 2026 Comparison Guides
+## Printable 1000×1500 Cheat Sheets & Embeddable Widgets
 
-- [2026 Seller Fee Benchmark: PayPal vs Stripe vs Payoneer vs Amazon vs eBay vs Etsy](https://sellergauge.com/guides/2026-seller-fee-benchmark)
-- [Poshmark vs Mercari vs Depop vs eBay vs Grailed Fees (2026)](https://sellergauge.com/guides/reseller-marketplace-fees-compared)
-- [Upwork vs Fiverr Fees (2026): How Much Do You Keep From $100 and $1,000?](https://sellergauge.com/guides/upwork-vs-fiverr-fees-2026)
-- [Wise vs Payoneer Fees (2026): Which Pays More on $1,000?](https://sellergauge.com/guides/wise-vs-payoneer-fees-2026)
+- **26 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
+- **Free `<iframe>` Calculator Embeds:** All **54 English calculators** can be embedded for free via `/embed/<slug>` (e.g., [`https://sellergauge.com/embed/grailed-fee-calculator`](https://sellergauge.com/embed/grailed-fee-calculator)) using the ready-to-copy snippet on each calculator page.
 
 ---
 
-## Machine-Readable AI Reference
+## Machine-Readable AI & Search References
 
 - [`/llms.txt`](https://sellergauge.com/llms.txt) — Concise directory + 2026 fee reference table
-- [`/llms-full.txt`](https://sellergauge.com/llms-full.txt) — Complete fee tables, FAQs, and official sources
-- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (90 URLs)
+- [`/llms-full.txt`](https://sellergauge.com/llms-full.txt) — Complete fee tables, formulas, FAQs, and official sources
+- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (114 URLs)
