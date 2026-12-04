@@ -1,0 +1,137 @@
+{
+  "source": "https://sellergauge.com",
+  "verifiedAt": "2026-12-04",
+  "calculatorsCount": {
+    "english": 54,
+    "german": 6,
+    "total": 60
+  },
+  "cheatSheetsUrl": "https://sellergauge.com/cheat-sheets",
+  "platforms": [
+    {
+      "platform": "Stripe",
+      "rate": "2.9% + $0.30",
+      "url": "https://sellergauge.com/calculators/stripe-fee-calculator"
+    },
+    {
+      "platform": "PayPal Checkout (US)",
+      "rate": "3.49% + $0.49 (+1.50% intl)",
+      "url": "https://sellergauge.com/calculators/paypal-fee-calculator"
+    },
+    {
+      "platform": "Square",
+      "rate": "2.6% + $0.15 in-person / 3.3% + $0.30 online",
+      "url": "https://sellergauge.com/calculators/square-fee-calculator"
+    },
+    {
+      "platform": "Payoneer",
+      "rate": "0% local rec / 1% ACH; $1.50 or <=2% FX out; $29.95/yr (<$2k/12mo)",
+      "url": "https://sellergauge.com/calculators/payoneer-fee-calculator"
+    },
+    {
+      "platform": "Wise vs Payoneer",
+      "rate": "Wise ~0.55% + $1.20 mid-market FX vs Payoneer <=2% FX",
+      "url": "https://sellergauge.com/calculators/wise-vs-payoneer-calculator"
+    },
+    {
+      "platform": "Amazon FBA (US)",
+      "rate": "15% referral + FBA + 3.5% fuel surcharge + Oct 15-Jan 14 peak",
+      "url": "https://sellergauge.com/calculators/amazon-fba-revenue-calculator"
+    },
+    {
+      "platform": "Walmart Marketplace",
+      "rate": "$0/mo + 6%-15% tiered referral (5% apparel <=$15)",
+      "url": "https://sellergauge.com/calculators/walmart-marketplace-fee-calculator"
+    },
+    {
+      "platform": "Etsy (US)",
+      "rate": "$0.20 listing + 6.5% transaction + 3% + $0.25 (+12%-15% Offsite Ads)",
+      "url": "https://sellergauge.com/calculators/etsy-fee-calculator"
+    },
+    {
+      "platform": "Printify + Etsy POD",
+      "rate": "Etsy fees + Printify base/ship ($29/mo Premium -20%)",
+      "url": "https://sellergauge.com/calculators/printify-etsy-profit-calculator"
+    },
+    {
+      "platform": "Shopify (US)",
+      "rate": "2.9%+$0.30 Basic / 2.7% Grow / 2.5% Adv. (+2%-0.6% 3rd-party)",
+      "url": "https://sellergauge.com/calculators/shopify-fee-calculator"
+    },
+    {
+      "platform": "TikTok Shop (US)",
+      "rate": "6% referral + optional 5%-20% creator affiliate",
+      "url": "https://sellergauge.com/calculators/tiktok-shop-fee-calculator"
+    },
+    {
+      "platform": "Temu Local-to-Local",
+      "rate": "~5% category referral + promos + returns allowance",
+      "url": "https://sellergauge.com/calculators/temu-profit-calculator"
+    },
+    {
+      "platform": "Grailed (May 2026)",
+      "rate": "6% (<$120, $1.99 min) / 9% ($120+) + 3.49% + $0.49 US Stripe",
+      "url": "https://sellergauge.com/calculators/grailed-fee-calculator"
+    },
+    {
+      "platform": "StockX (Level 1 US)",
+      "rate": "9% seller + 3% processing + $5.00 flat US ship",
+      "url": "https://sellergauge.com/calculators/stockx-fee-calculator"
+    },
+    {
+      "platform": "GOAT (US 90+)",
+      "rate": "9.5% + $5 + 2.9% ACH cash-out (0% GOAT credit)",
+      "url": "https://sellergauge.com/calculators/goat-fee-calculator"
+    },
+    {
+      "platform": "eBay (US)",
+      "rate": "13.6% (item + ship + tax) + $0.40 (>$10)",
+      "url": "https://sellergauge.com/calculators/ebay-fee-calculator"
+    },
+    {
+      "platform": "Poshmark (US)",
+      "rate": "$2.95 under $15 / 20% at $15+",
+      "url": "https://sellergauge.com/calculators/poshmark-fee-calculator"
+    },
+    {
+      "platform": "Mercari (US)",
+      "rate": "10% flat (processing included)",
+      "url": "https://sellergauge.com/calculators/mercari-fee-calculator"
+    },
+    {
+      "platform": "Depop (US/UK)",
+      "rate": "0% selling + 3.3% + $0.45 US (+8% optional Boost)",
+      "url": "https://sellergauge.com/calculators/depop-fee-calculator"
+    },
+    {
+      "platform": "Vinted",
+      "rate": "0% seller fee",
+      "url": "https://sellergauge.com/calculators/vinted-fee-calculator"
+    },
+    {
+      "platform": "Whatnot",
+      "rate": "8% item (4% coins) + 2.9% + $0.30 processing",
+      "url": "https://sellergauge.com/calculators/whatnot-fee-calculator"
+    },
+    {
+      "platform": "TCGplayer",
+      "rate": "10.75% ($75 cap) + 2.5% + $0.30 processing",
+      "url": "https://sellergauge.com/calculators/tcgplayer-fee-calculator"
+    },
+    {
+      "platform": "Upwork vs Fiverr",
+      "rate": "Upwork 0%-15% vs Fiverr 20% flat",
+      "url": "https://sellergauge.com/calculators/upwork-fee-calculator"
+    },
+    {
+      "platform": "Gumroad vs Paddle",
+      "rate": "Paddle MoR 5% + $0.50 all-in vs Gumroad 10% + $0.50 + 2.9% + $0.30",
+      "url": "https://sellergauge.com/calculators/gumroad-vs-paddle-fee-calculator"
+    },
+    {
+      "platform": "App Store & Google Play",
+      "rate": "15% Small Business <=$1M/yr vs 30% standard",
+      "url": "https://sellergauge.com/calculators/app-store-fee-calculator"
+    }
+  ]
+}
