@@ -2,7 +2,7 @@
 
 Live site: **[https://sellergauge.com](https://sellergauge.com)** · Printable Cheat Sheets: **[sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)** · Deutsch (DACH): **[sellergauge.com/de](https://sellergauge.com/de)**
 
-**SellerGauge** provides **60 free, no-sign-up calculators** (**54 English** + **6 German `/de`**), **41 source-backed guides**, and **26 vertical `1000×1500` PNG cheat sheets** for online sellers, resellers, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
+**SellerGauge** provides **64 free, no-sign-up calculators** (**58 English** + **6 German `/de`**), **42 source-backed guides**, and **44 vertical `1000×1500` PNG cheat sheets** for online sellers, resellers, digital creators, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
 
 Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`](./data/2026-seller-fees.json)
 
@@ -39,6 +39,9 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 | **Upwork vs Fiverr** | Upwork 0%–15% (+$0.99 local bank) vs Fiverr 20% flat | $899.01 vs $800.00 on $1,000 | [Upwork Fee Calculator](https://sellergauge.com/calculators/upwork-fee-calculator) |
 | **Gumroad vs Paddle MoR** | Paddle 5% + $0.50 all-in vs Gumroad 10% + $0.50 + 2.9% + $0.30 | $94.50 vs $86.30 on $100 | [Gumroad vs Paddle Calculator](https://sellergauge.com/calculators/gumroad-vs-paddle-fee-calculator) |
 | **App Store & Google Play** | 15% Small Business (<=$1M/yr, enroll) vs 30% standard | $16.99 vs $13.99 on $19.99 | [App Store Fee Calculator](https://sellergauge.com/calculators/app-store-fee-calculator) |
+| **Substack** | 10% platform + 2.9% + $0.30 card + 0.7% Stripe Billing | $6.61 net ($8/mo) / $68.82 ($80/yr) | [Substack Fee Calculator](https://sellergauge.com/calculators/substack-fee-calculator) |
+| **Whop** | 2.7% + $0.30 domestic card (+1.5% intl; $2.50 ACH payout) | $97.00 net on $100 | [Whop Fee Calculator](https://sellergauge.com/calculators/whop-fee-calculator) |
+| **Ko-fi vs Buy Me a Coffee** | Ko-fi 0% tips / $12/mo Gold (0% all) vs BMAC 5% all | Gold breaks even @ $240/mo shop | [Ko-fi vs BMAC Calculator](https://sellergauge.com/calculators/kofi-vs-buy-me-a-coffee-calculator) |
 
 ---
 
@@ -46,7 +49,7 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 | Region / Platform | 2026 Standard Rate | Live Calculator |
 | --- | --- | --- |
-| UK VAT / PayPal UK / eBay UK / Etsy UK | 20% VAT · PayPal 2.9%+£0.30 · eBay 0% private | [UK VAT Calculator](https://sellergauge.com/calculators/uk-vat-calculator) |
+| UK VAT / PayPal UK / eBay UK / Etsy UK / TikTok Shop UK | 20% VAT · PayPal 2.9%+£0.30 · eBay 0% private · TikTok UK 9% | [TikTok Shop UK Calculator](https://sellergauge.com/calculators/tiktok-shop-uk-fee-calculator) |
 | Australia GST | 10% GST (1/11th of gross) | [Australia GST Calculator](https://sellergauge.com/calculators/au-gst-calculator) |
 | Canada GST / HST | 5% GST to 15% HST by province | [Canada GST/HST Calculator](https://sellergauge.com/calculators/canada-gst-hst-calculator) |
 | **PayPal Gebührenrechner (DE)** | 2,49% + 0,35 € DE Inlandszahlung | [PayPal Gebührenrechner](https://sellergauge.com/de/paypal-gebuehrenrechner) |
@@ -58,14 +61,15 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 ## Printable 1000×1500 Cheat Sheets & Embeddable Widgets
 
-- **26 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
-- **Free `<iframe>` Calculator Embeds:** All **54 English calculators** can be embedded for free via `/embed/<slug>` (e.g., [`https://sellergauge.com/embed/grailed-fee-calculator`](https://sellergauge.com/embed/grailed-fee-calculator)) using the ready-to-copy snippet on each calculator page.
+- **44 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
+- **Free `<iframe>` Calculator Embeds:** All **58 English calculators** can be embedded for free via `/embed/<slug>` (e.g., [`https://sellergauge.com/embed/grailed-fee-calculator`](https://sellergauge.com/embed/grailed-fee-calculator)) using the ready-to-copy snippet on each calculator page.
 
 ---
 
 ## Flagship 2026 Comparison Guides
 
 - [2026 Seller Fee Benchmark: 29 Platforms Compared on $50, $100 & $1,000](https://sellergauge.com/guides/2026-seller-fee-benchmark)
+- [Substack vs Whop vs Patreon vs Ko-fi & Buy Me a Coffee Fees (2026)](https://sellergauge.com/guides/creator-platform-fees-2026-substack-whop-patreon-kofi)
 - [App Store vs Google Play vs Web Checkout Fees (2026): 15% vs 30%](https://sellergauge.com/guides/app-store-vs-google-play-vs-web-fees-2026)
 - [eBay Payoneer Fees Explained (2026)](https://sellergauge.com/guides/ebay-payoneer-fees-explained)
 - [Square vs Stripe vs PayPal Fees (2026): POS, Online & Invoice](https://sellergauge.com/guides/square-vs-stripe-vs-paypal-fees-2026)
@@ -82,4 +86,4 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 - [`/llms.txt`](https://sellergauge.com/llms.txt) — Concise directory + 2026 fee reference table
 - [`/llms-full.txt`](https://sellergauge.com/llms-full.txt) — Complete fee tables, formulas, FAQs, and official sources
-- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (115 URLs)
+- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (120 URLs)
