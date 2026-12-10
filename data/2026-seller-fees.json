@@ -1,12 +1,27 @@
 {
   "source": "https://sellergauge.com",
   "verifiedAt": "2026-12-04",
+  "updatedAt": "2026-12-10",
   "calculatorsCount": {
     "english": 54,
     "german": 6,
     "total": 60
   },
+  "guidesCount": 41,
+  "sitemapUrls": 115,
   "cheatSheetsUrl": "https://sellergauge.com/cheat-sheets",
+  "flagshipGuides": [
+    "https://sellergauge.com/guides/2026-seller-fee-benchmark",
+    "https://sellergauge.com/guides/app-store-vs-google-play-vs-web-fees-2026",
+    "https://sellergauge.com/guides/ebay-payoneer-fees-explained",
+    "https://sellergauge.com/guides/square-vs-stripe-vs-paypal-fees-2026",
+    "https://sellergauge.com/guides/walmart-marketplace-vs-amazon-fba-fees-2026",
+    "https://sellergauge.com/guides/goat-vs-stockx-vs-grailed-fees-2026",
+    "https://sellergauge.com/guides/tiktok-shop-vs-temu-vs-shopify-fees-2026",
+    "https://sellergauge.com/guides/gumroad-vs-paddle-vs-patreon-fees-2026",
+    "https://sellergauge.com/guides/printify-etsy-profit-margin-guide-2026",
+    "https://sellergauge.com/guides/uk-au-ca-vat-gst-and-seller-fees-2026"
+  ],
   "platforms": [
     {
       "platform": "Stripe",
@@ -25,7 +40,7 @@
     },
     {
       "platform": "Payoneer",
-      "rate": "0% local rec / 1% ACH; $1.50 or <=2% FX out; $29.95/yr (<$2k/12mo)",
+      "rate": "0% local rec / 1% ACH; $1.50 or <=2% FX out; $29.95/yr (<$6k/12mo)",
       "url": "https://sellergauge.com/calculators/payoneer-fee-calculator"
     },
     {
