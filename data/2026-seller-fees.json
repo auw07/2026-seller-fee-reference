@@ -3,15 +3,17 @@
   "verifiedAt": "2026-12-04",
   "updatedAt": "2026-12-10",
   "calculatorsCount": {
-    "english": 54,
+    "english": 58,
     "german": 6,
-    "total": 60
+    "total": 64
   },
-  "guidesCount": 41,
-  "sitemapUrls": 115,
+  "guidesCount": 42,
+  "cheatSheetsCount": 44,
+  "sitemapUrls": 120,
   "cheatSheetsUrl": "https://sellergauge.com/cheat-sheets",
   "flagshipGuides": [
     "https://sellergauge.com/guides/2026-seller-fee-benchmark",
+    "https://sellergauge.com/guides/creator-platform-fees-2026-substack-whop-patreon-kofi",
     "https://sellergauge.com/guides/app-store-vs-google-play-vs-web-fees-2026",
     "https://sellergauge.com/guides/ebay-payoneer-fees-explained",
     "https://sellergauge.com/guides/square-vs-stripe-vs-paypal-fees-2026",
@@ -147,6 +149,26 @@
       "platform": "App Store & Google Play",
       "rate": "15% Small Business <=$1M/yr vs 30% standard",
       "url": "https://sellergauge.com/calculators/app-store-fee-calculator"
+    },
+    {
+      "platform": "Substack",
+      "rate": "10% platform + 2.9% + $0.30 Stripe + 0.7% Stripe Billing",
+      "url": "https://sellergauge.com/calculators/substack-fee-calculator"
+    },
+    {
+      "platform": "Whop",
+      "rate": "2.7% + $0.30 domestic card (+1.5% intl; $2.50 ACH payout)",
+      "url": "https://sellergauge.com/calculators/whop-fee-calculator"
+    },
+    {
+      "platform": "TikTok Shop UK",
+      "rate": "9% standard UK commission (VAT-incl.) + optional affiliate %",
+      "url": "https://sellergauge.com/calculators/tiktok-shop-uk-fee-calculator"
+    },
+    {
+      "platform": "Ko-fi vs Buy Me a Coffee",
+      "rate": "Ko-fi 0% tips / $12/mo Gold (0% all) vs BMAC 5% all",
+      "url": "https://sellergauge.com/calculators/kofi-vs-buy-me-a-coffee-calculator"
     }
   ]
 }
