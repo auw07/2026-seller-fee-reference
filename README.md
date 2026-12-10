@@ -2,7 +2,7 @@
 
 Live site: **[https://sellergauge.com](https://sellergauge.com)** · Printable Cheat Sheets: **[sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)** · Deutsch (DACH): **[sellergauge.com/de](https://sellergauge.com/de)**
 
-**SellerGauge** provides **60 free, no-sign-up calculators** (**54 English** + **6 German `/de`**), **26 vertical `1000×1500` PNG cheat sheets**, and source-backed guides for online sellers, resellers, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
+**SellerGauge** provides **60 free, no-sign-up calculators** (**54 English** + **6 German `/de`**), **41 source-backed guides**, and **26 vertical `1000×1500` PNG cheat sheets** for online sellers, resellers, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
 
 Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`](./data/2026-seller-fees.json)
 
@@ -16,7 +16,7 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 | **Stripe** (Online Card) | 2.9% + $0.30 | $3.20 fee ($96.80 net on $100) | [Stripe Fee Calculator](https://sellergauge.com/calculators/stripe-fee-calculator) |
 | **PayPal Checkout** (US) | 3.49% + $0.49 (+1.50% intl) | $3.98 fee ($96.02 net on $100) | [PayPal Fee Calculator](https://sellergauge.com/calculators/paypal-fee-calculator) |
 | **Wise vs Payoneer** ($1,000 FX) | Wise ~0.55% + $1.20 vs Payoneer up to 2% FX | $993.30 vs $980.00 ($970 w/ 1% rec) | [Wise vs Payoneer Calculator](https://sellergauge.com/calculators/wise-vs-payoneer-calculator) |
-| **Payoneer** | 0% local rec / 1% ACH; $1.50 or <=2% FX out; $29.95/yr (<$2k/12mo) | $0–$20 FX + annual rule | [Payoneer Fee Calculator](https://sellergauge.com/calculators/payoneer-fee-calculator) |
+| **Payoneer** | 0% local rec / 1% ACH; $1.50 or <=2% FX out; $29.95/yr (<$6k/12mo) | $0–$20 FX + annual rule | [Payoneer Fee Calculator](https://sellergauge.com/calculators/payoneer-fee-calculator) |
 | **Shopify** (Shopify Payments US) | 2.9%+$0.30 Basic; 2.7% Grow; 2.5% Adv. (+2%–0.6% 3rd-party) | $2.77 on $85 (Basic) | [Shopify Fee Calculator](https://sellergauge.com/calculators/shopify-fee-calculator) |
 | **Vinted** (US / UK / EU) | 0% seller fee (buyer pays $0.70 + 5%) | $100.00 net on $100 | [Vinted Fee Calculator](https://sellergauge.com/calculators/vinted-fee-calculator) |
 | **Depop** (US / UK, non-Boosted) | 0% selling fee + 3.3% + $0.45 US (+8% optional Boost) | $96.25 net on $100 | [Depop Fee Calculator](https://sellergauge.com/calculators/depop-fee-calculator) |
@@ -63,8 +63,23 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 ---
 
+## Flagship 2026 Comparison Guides
+
+- [2026 Seller Fee Benchmark: 29 Platforms Compared on $50, $100 & $1,000](https://sellergauge.com/guides/2026-seller-fee-benchmark)
+- [App Store vs Google Play vs Web Checkout Fees (2026): 15% vs 30%](https://sellergauge.com/guides/app-store-vs-google-play-vs-web-fees-2026)
+- [eBay Payoneer Fees Explained (2026)](https://sellergauge.com/guides/ebay-payoneer-fees-explained)
+- [Square vs Stripe vs PayPal Fees (2026): POS, Online & Invoice](https://sellergauge.com/guides/square-vs-stripe-vs-paypal-fees-2026)
+- [Walmart Marketplace vs Amazon FBA Fees (2026)](https://sellergauge.com/guides/walmart-marketplace-vs-amazon-fba-fees-2026)
+- [GOAT vs StockX vs Grailed Fees (2026)](https://sellergauge.com/guides/goat-vs-stockx-vs-grailed-fees-2026)
+- [TikTok Shop vs Temu vs Shopify Fees (2026)](https://sellergauge.com/guides/tiktok-shop-vs-temu-vs-shopify-fees-2026)
+- [Gumroad vs Paddle vs Patreon Fees (2026)](https://sellergauge.com/guides/gumroad-vs-paddle-vs-patreon-fees-2026)
+- [Printify + Etsy Profit Margin Guide (2026)](https://sellergauge.com/guides/printify-etsy-profit-margin-guide-2026)
+- [UK VAT, Australia GST & Canada GST/HST + Seller Fees (2026)](https://sellergauge.com/guides/uk-au-ca-vat-gst-and-seller-fees-2026)
+
+---
+
 ## Machine-Readable AI & Search References
 
 - [`/llms.txt`](https://sellergauge.com/llms.txt) — Concise directory + 2026 fee reference table
 - [`/llms-full.txt`](https://sellergauge.com/llms-full.txt) — Complete fee tables, formulas, FAQs, and official sources
-- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (114 URLs)
+- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (115 URLs)
