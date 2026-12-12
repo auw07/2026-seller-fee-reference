@@ -2,7 +2,7 @@
 
 Live site: **[https://sellergauge.com](https://sellergauge.com)** · Printable Cheat Sheets: **[sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)** · Deutsch (DACH): **[sellergauge.com/de](https://sellergauge.com/de)**
 
-**SellerGauge** provides **64 free, no-sign-up calculators** (**58 English** + **6 German `/de`**), **42 source-backed guides**, and **44 vertical `1000×1500` PNG cheat sheets** for online sellers, resellers, digital creators, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
+**SellerGauge** provides **66 free, no-sign-up calculators** (**60 English** + **6 German `/de`**), **43 source-backed guides**, and **46 vertical `1000×1500` PNG cheat sheets** (checked December 12, 2026) for online sellers, resellers, digital creators, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
 
 Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`](./data/2026-seller-fees.json)
 
@@ -15,6 +15,7 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 | **Square** (In-Person / Online) | 2.6% + $0.15 in-person; 3.3% + $0.30 online | $97.25 / $96.40 net on $100 | [Square Fee Calculator](https://sellergauge.com/calculators/square-fee-calculator) |
 | **Stripe** (Online Card) | 2.9% + $0.30 | $3.20 fee ($96.80 net on $100) | [Stripe Fee Calculator](https://sellergauge.com/calculators/stripe-fee-calculator) |
 | **PayPal Checkout** (US) | 3.49% + $0.49 (+1.50% intl) | $3.98 fee ($96.02 net on $100) | [PayPal Fee Calculator](https://sellergauge.com/calculators/paypal-fee-calculator) |
+| **PayPal vs Stripe (US)** | PayPal 3.49%+$0.49 vs Stripe 2.9%+$0.30 (+FX) | Stripe saves $0.78–$2.78 per $100 | [PayPal vs Stripe Fee Calculator](https://sellergauge.com/calculators/paypal-vs-stripe-fee-calculator) |
 | **Wise vs Payoneer** ($1,000 FX) | Wise ~0.55% + $1.20 vs Payoneer up to 2% FX | $993.30 vs $980.00 ($970 w/ 1% rec) | [Wise vs Payoneer Calculator](https://sellergauge.com/calculators/wise-vs-payoneer-calculator) |
 | **Payoneer** | 0% local rec / 1% ACH; $1.50 or <=2% FX out; $29.95/yr (<$6k/12mo) | $0–$20 FX + annual rule | [Payoneer Fee Calculator](https://sellergauge.com/calculators/payoneer-fee-calculator) |
 | **Shopify** (Shopify Payments US) | 2.9%+$0.30 Basic; 2.7% Grow; 2.5% Adv. (+2%–0.6% 3rd-party) | $2.77 on $85 (Basic) | [Shopify Fee Calculator](https://sellergauge.com/calculators/shopify-fee-calculator) |
@@ -32,8 +33,9 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 | **Break-Even ROAS** | Formula comparing Shopify Ads vs Marketplace affiliates | 4.50x ROAS vs 20% TT affiliate | [Break-Even ROAS Calculator](https://sellergauge.com/calculators/break-even-roas-calculator) |
 | **Temu** (Local-to-Local US) | ~5% category referral + promos + returns allowance | $9.70 est. net on $28 ($8 COGS) | [Temu Profit Calculator](https://sellergauge.com/calculators/temu-profit-calculator) |
 | **eBay** (US most cats.) | 13.6% on item + ship + tax + $0.40 (>$10) | $10.60 fee on $65 + $10 ship | [eBay Fee Calculator](https://sellergauge.com/calculators/ebay-fee-calculator) |
+| **eBay + Payoneer (Intl)** | 13.6% + $0.40 + 1.65% intl + up to 2% FX | $95.12 take-home on $115 ($100+$15) | [eBay Payoneer Fee Calculator](https://sellergauge.com/calculators/ebay-payoneer-fee-calculator) |
 | **Amazon FBA** (US) | 15% referral + FBA + 3.5% fuel (Apr 2026) + Oct 15–Jan 14 peak | $39.99/mo Pro breaks even @ 41/mo | [Amazon FBA Revenue Calculator](https://sellergauge.com/calculators/amazon-fba-revenue-calculator) |
-| **Walmart Marketplace** (US) | $0/mo plan + 6%–15% tiered referral (5% apparel <=$15) | Zero monthly subscription | [Walmart Marketplace Calculator](https://sellergauge.com/calculators/walmart-marketplace-fee-calculator) |
+| **Walmart Marketplace** (US) | $0/mo plan + 6%–15% tiered referral + WFS $3.45–$10.15 (1–15 lb) & $0.80–$2.50/cu ft storage | $45 SKU: 2.63x break-even ROAS | [Walmart Marketplace Calculator](https://sellergauge.com/calculators/walmart-marketplace-fee-calculator) |
 | **Landed Cost** | (Factory + Freight + Customs Duty + Brokerage + Prep) ÷ Units | $6.50 FOB -> $9.88/unit landed | [Landed Cost Calculator](https://sellergauge.com/calculators/landed-cost-calculator) |
 | **Poshmark** (US) | $2.95 flat under $15; 20% at $15+ | $80.00 net on $100 | [Poshmark Fee Calculator](https://sellergauge.com/calculators/poshmark-fee-calculator) |
 | **Upwork vs Fiverr** | Upwork 0%–15% (+$0.99 local bank) vs Fiverr 20% flat | $899.01 vs $800.00 on $1,000 | [Upwork Fee Calculator](https://sellergauge.com/calculators/upwork-fee-calculator) |
@@ -61,8 +63,8 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 ## Printable 1000×1500 Cheat Sheets & Embeddable Widgets
 
-- **44 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
-- **Free `<iframe>` Calculator Embeds:** All **58 English calculators** can be embedded for free via `/embed/<slug>` (e.g., [`https://sellergauge.com/embed/grailed-fee-calculator`](https://sellergauge.com/embed/grailed-fee-calculator)) using the ready-to-copy snippet on each calculator page.
+- **46 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
+- **Free `<iframe>` Calculator Embeds:** All **60 English calculators** can be embedded for free via `/embed/<slug>` (e.g., [`https://sellergauge.com/embed/grailed-fee-calculator`](https://sellergauge.com/embed/grailed-fee-calculator)) using the ready-to-copy snippet on each calculator page.
 
 ---
 
@@ -72,6 +74,7 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 - [Substack vs Whop vs Patreon vs Ko-fi & Buy Me a Coffee Fees (2026)](https://sellergauge.com/guides/creator-platform-fees-2026-substack-whop-patreon-kofi)
 - [App Store vs Google Play vs Web Checkout Fees (2026): 15% vs 30%](https://sellergauge.com/guides/app-store-vs-google-play-vs-web-fees-2026)
 - [eBay Payoneer Fees Explained (2026)](https://sellergauge.com/guides/ebay-payoneer-fees-explained)
+- [Payoneer Tax Calculator & 1099-K Fee Deductions (2026)](https://sellergauge.com/guides/payoneer-tax-and-1099-k-deductions-explained)
 - [Square vs Stripe vs PayPal Fees (2026): POS, Online & Invoice](https://sellergauge.com/guides/square-vs-stripe-vs-paypal-fees-2026)
 - [Walmart Marketplace vs Amazon FBA Fees (2026)](https://sellergauge.com/guides/walmart-marketplace-vs-amazon-fba-fees-2026)
 - [GOAT vs StockX vs Grailed Fees (2026)](https://sellergauge.com/guides/goat-vs-stockx-vs-grailed-fees-2026)
@@ -86,4 +89,4 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 - [`/llms.txt`](https://sellergauge.com/llms.txt) — Concise directory + 2026 fee reference table
 - [`/llms-full.txt`](https://sellergauge.com/llms-full.txt) — Complete fee tables, formulas, FAQs, and official sources
-- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (120 URLs)
+- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (123 URLs)
