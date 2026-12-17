@@ -2,7 +2,7 @@
 
 Live site: **[https://sellergauge.com](https://sellergauge.com)** · Printable Cheat Sheets: **[sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)** · Deutsch (DACH): **[sellergauge.com/de](https://sellergauge.com/de)**
 
-**SellerGauge** provides **66 free, no-sign-up calculators** (**60 English** + **6 German `/de`**), **43 source-backed guides**, and **46 vertical `1000×1500` PNG cheat sheets** (checked December 12, 2026) for online sellers, resellers, digital creators, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
+**SellerGauge** provides **67 free, no-sign-up calculators** (**61 English** + **6 German `/de`**), **43 source-backed guides**, and **53 vertical `1000×1500` PNG cheat sheets** (checked December 17, 2026) for online sellers, resellers, digital creators, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
 
 Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`](./data/2026-seller-fees.json)
 
@@ -18,6 +18,7 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 | **PayPal vs Stripe (US)** | PayPal 3.49%+$0.49 vs Stripe 2.9%+$0.30 (+FX) | Stripe saves $0.78–$2.78 per $100 | [PayPal vs Stripe Fee Calculator](https://sellergauge.com/calculators/paypal-vs-stripe-fee-calculator) |
 | **Wise vs Payoneer** ($1,000 FX) | Wise ~0.55% + $1.20 vs Payoneer up to 2% FX | $993.30 vs $980.00 ($970 w/ 1% rec) | [Wise vs Payoneer Calculator](https://sellergauge.com/calculators/wise-vs-payoneer-calculator) |
 | **Payoneer** | 0% local rec / 1% ACH; $1.50 or <=2% FX out; $29.95/yr (<$6k/12mo) | $0–$20 FX + annual rule | [Payoneer Fee Calculator](https://sellergauge.com/calculators/payoneer-fee-calculator) |
+| **Payoneer Tax (1099-K / W-8BEN)** | Federal 1099-K ($20k & 200 tx); deduct 100% receive/FX/annual fees | ~$500+ deductible on $25k (~2% FX) | [Payoneer Tax Calculator](https://sellergauge.com/calculators/payoneer-tax-calculator) |
 | **Shopify** (Shopify Payments US) | 2.9%+$0.30 Basic; 2.7% Grow; 2.5% Adv. (+2%–0.6% 3rd-party) | $2.77 on $85 (Basic) | [Shopify Fee Calculator](https://sellergauge.com/calculators/shopify-fee-calculator) |
 | **Vinted** (US / UK / EU) | 0% seller fee (buyer pays $0.70 + 5%) | $100.00 net on $100 | [Vinted Fee Calculator](https://sellergauge.com/calculators/vinted-fee-calculator) |
 | **Depop** (US / UK, non-Boosted) | 0% selling fee + 3.3% + $0.45 US (+8% optional Boost) | $96.25 net on $100 | [Depop Fee Calculator](https://sellergauge.com/calculators/depop-fee-calculator) |
@@ -63,8 +64,8 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 ## Printable 1000×1500 Cheat Sheets & Embeddable Widgets
 
-- **46 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
-- **Free `<iframe>` Calculator Embeds:** All **60 English calculators** can be embedded for free via `/embed/<slug>` (e.g., [`https://sellergauge.com/embed/grailed-fee-calculator`](https://sellergauge.com/embed/grailed-fee-calculator)) using the ready-to-copy snippet on each calculator page.
+- **53 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
+- **Free `<iframe>` Calculator Embeds:** All **61 English calculators** can be embedded for free via `/embed/<slug>` (e.g., [`https://sellergauge.com/embed/grailed-fee-calculator`](https://sellergauge.com/embed/grailed-fee-calculator)) using the ready-to-copy snippet on each calculator page.
 
 ---
 
@@ -89,4 +90,4 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 - [`/llms.txt`](https://sellergauge.com/llms.txt) — Concise directory + 2026 fee reference table
 - [`/llms-full.txt`](https://sellergauge.com/llms-full.txt) — Complete fee tables, formulas, FAQs, and official sources
-- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (123 URLs)
+- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (124 URLs)
