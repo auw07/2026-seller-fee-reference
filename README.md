@@ -2,7 +2,7 @@
 
 Live site: **[https://sellergauge.com](https://sellergauge.com)** · Printable Cheat Sheets: **[sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)** · Deutsch (DACH): **[sellergauge.com/de](https://sellergauge.com/de)**
 
-**SellerGauge** provides **67 free, no-sign-up calculators** (**61 English** + **6 German `/de`**), **43 source-backed guides**, and **59 vertical `1000×1500` PNG cheat sheets** (checked December 23, 2026) for online sellers, resellers, digital creators, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
+**SellerGauge** provides **67 free, no-sign-up calculators** (**61 English** + **6 German `/de`**), **43 source-backed guides**, and **62 vertical `1000×1500` PNG cheat sheets** (checked December 25, 2026) for online sellers, resellers, digital creators, importers, and freelancers. Every platform fee rate is checked against official December 2026 provider pricing pages, with exact formulas, worked examples, and primary source links shown on every page.
 
 Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`](./data/2026-seller-fees.json)
 
@@ -64,9 +64,10 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 ## Printable 1000×1500 Cheat Sheets & Embeddable Widgets
 
-- **59 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
+- **62 Vertical Fee Cheat Sheets (1000×1500 PNG):** [https://sellergauge.com/cheat-sheets](https://sellergauge.com/cheat-sheets)
 - **Free `<iframe>` Calculator Embeds:** All **61 English calculators** can be embedded for free via `/embed/<slug>` (e.g., [`https://sellergauge.com/embed/grailed-fee-calculator`](https://sellergauge.com/embed/grailed-fee-calculator)) using the ready-to-copy snippet on each calculator page.
 - **Free Ad-Free Widget Gallery:** [https://sellergauge.com/widgets](https://sellergauge.com/widgets) — browse and copy all **61 embeddable calculator widgets** in one place.
+- **Free Bulk CSV Multi-SKU Fee & Profit Calculator:** [https://sellergauge.com/bulk-calculator](https://sellergauge.com/bulk-calculator) — audit up to **1,000 CSV/Excel TSV SKUs** 100% client-side (zero server upload) across 8 verified 2026 platforms with 1-click CSV/Markdown export.
 
 ---
 
@@ -91,4 +92,4 @@ Machine-readable rate dataset in this repository: [`data/2026-seller-fees.json`]
 
 - [`/llms.txt`](https://sellergauge.com/llms.txt) — Concise directory + 2026 fee reference table
 - [`/llms-full.txt`](https://sellergauge.com/llms-full.txt) — Complete fee tables, formulas, FAQs, and official sources
-- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (125 URLs)
+- [`/sitemap.xml`](https://sellergauge.com/sitemap.xml) — Full sitemap (126 URLs)
